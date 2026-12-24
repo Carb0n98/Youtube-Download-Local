@@ -185,17 +185,3 @@ pyinstaller --noconfirm --clean YTDownloadManager.spec
 
 O resultado fica em `dist\YTDownloadManager`. Para distribuir, compacte o conteúdo dessa pasta junto com `install.ps1`, `uninstall.ps1` e `README-INSTALACAO.txt`. O pacote inclui Python, Tkinter, yt-dlp e FFmpeg; o computador de destino não precisa ter Python instalado.
 
-O `.gitignore` exclui o conteúdo de `dist\`, `build\`, `.venv\`, `.tcl-runtime\` e os executáveis de FFmpeg. Publique o ZIP como arquivo de uma **GitHub Release**, não como commit do repositório.
-
-## Enviar alterações ao GitHub
-
-Depois de editar e revisar os arquivos:
-
-```powershell
-git status
-git add .
-git commit -m "Descreva a alteração"
-git push
-```
-
-Revise `git status` antes de `git add .`. O `.gitignore` evita adicionar os artefatos locais listados acima.
