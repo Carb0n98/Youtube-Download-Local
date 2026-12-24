@@ -44,3 +44,6 @@ Thumbs.db
 Desktop.ini
 .vscode/
 .idea/
+
+# Pacote local do UserScript com preferencias do gerenciador
+DownForge*Script.zip
