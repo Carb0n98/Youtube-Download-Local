@@ -1,0 +1,46 @@
+# Ambientes Python e cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configuração local e segredos
+.env
+.env.*
+!.env.example
+.secrets/
+
+# Builds e pacotes gerados
+build/
+dist/
+release/
+*.spec.bak
+
+# Runtime Tcl/Tk extraído localmente para empacotar
+.tcl-runtime/
+
+# Executáveis externos grandes (instale FFmpeg ou forneça-os localmente)
+bin/ffmpeg.exe
+bin/ffprobe.exe
+bin/ffmpeg
+bin/ffprobe
+
+# Banco local, configurações e logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Arquivos de download e temporários
+*.part
+*.ytdl
+*.tmp
+*.bak
+
+# Arquivos do Windows e editores
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
